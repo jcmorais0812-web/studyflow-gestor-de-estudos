@@ -1,0 +1,55 @@
+/* =====================================================================
+   StudyFlow - folha de estilo EXTERNA (3º nível de escopo do CSS)
+   Seletores de TAG, CLASSE e IDENTIDADE (ID) usados abaixo.
+   ===================================================================== */
+
+/* ---------- Seletores de TAG ---------- */
+body {
+  background-color: #f4f6fb;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+h1, h2, h3 {
+  font-weight: 700;
+}
+footer {
+  font-size: 0.9rem;
+}
+th {
+  white-space: nowrap;
+}
+
+/* ---------- Seletores de CLASSE ---------- */
+.conteudo-principal {
+  padding-top: 1.5rem;
+  padding-bottom: 5rem; /* espaço para o rodapé fixo não cobrir o conteúdo */
+}
+.card-resumo {
+  border: 0;
+  border-left: 6px solid #0d6efd;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.15s ease;
+}
+.card-resumo:hover {
+  transform: translateY(-3px);
+}
+.card-resumo.alta  { border-left-color: #dc3545; }
+.card-resumo.media { border-left-color: #ffc107; }
+.card-resumo.baixa { border-left-color: #198754; }
+.numero-grande {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* ---------- Seletores de IDENTIDADE (ID) ---------- */
+#hero {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  color: #fff;
+  border-radius: 1rem;
+}
+#tabela-itens tbody tr:hover {
+  background-color: #eef3ff;
+}
+#rodape-principal {
+  letter-spacing: 0.3px;
+}
